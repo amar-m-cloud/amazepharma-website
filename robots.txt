@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amazepharma.com/sitemap.xml
