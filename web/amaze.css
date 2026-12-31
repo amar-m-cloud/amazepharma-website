@@ -1,0 +1,164 @@
+:root{--brand:#01923f;--sky:#009add;--sun:#ed8017;--ink:#103c39;--green:#00763b;--teal:#00844b;--body:#415e5a;--pale:#f2faf6;--line:#d9eae3;--head:80px}
+.wrap{width:min(89%,1336px)}
+.top{width:min(90%,1370px)}
+nav{font-size:.985rem;gap:clamp(19px,2.2vw,36px)}
+.tools .button,.button{border-radius:30px}
+.button:not(.secondary){background:linear-gradient(110deg,#008444,#00753a);box-shadow:0 5px 14px #00793e24;color:white;border:none}
+.button:not(.secondary):hover{background:#006635}
+.button.secondary{background:#ffffffda;color:#076746;border-color:#77af9c}
+.brand img{width:clamp(133px,10.8vw,168px)}
+.hero{background:#ecfaf2 url(assets/hero.webp) center/100% 100% no-repeat;overflow:visible}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,#f5fdfc2e,#f6fff5ac 51%,#c9fada55 78%,#eaffea42),linear-gradient(0deg,#effff6ad,transparent 26%)}
+.stage{padding:clamp(48px,4.6vw,85px) 0 clamp(110px,9.5vw,172px);min-height:clamp(530px,42.5vw,762px);justify-content:center;text-align:center}
+#message{display:flex;align-items:center;flex-direction:column;padding:0}
+#message .eyebrow{font-size:clamp(.8rem,1.02vw,1rem);color:#00753b;letter-spacing:.15em;gap:13px}
+#message .eyebrow:before,#message .eyebrow:after{content:'';display:block;width:26px;height:2px;background:var(--sun);border-radius:2px}
+h1{font-size:clamp(4.1rem,5.85vw,7.5rem);margin:19px 0 27px;line-height:1.01;letter-spacing:-.058em}
+h1 em{margin:0 auto;line-height:1.09;padding:0 6px .06em;background-image:linear-gradient(104deg,#007fb8 3%,#008a9e 35%,#008944 73%,#007934)}
+.intro{font-size:clamp(1.08rem,1.36vw,1.43rem);max-width:min(43vw,630px);text-wrap:balance;line-height:1.5;color:#365956}
+.hero .actions{justify-content:center;margin-top:27px}
+.hero .button{min-height:51px}
+.areas{position:relative;padding:0;z-index:1;scroll-margin-top:25px}
+.specialties{margin:clamp(-98px,-5.25vw,-62px) 0 0;gap:clamp(10px,1.1vw,20px)}
+.specialties button,.specialties button:nth-child(even){background:white;border:1px solid #dfede7;box-shadow:0 9px 25px #08443313;min-height:clamp(139px,11vw,178px);border-radius:19px;gap:10px;padding:18px 8px 13px}
+.specialties button:hover,.specialties button:nth-child(even):hover{box-shadow:0 9px 24px #007f4621;transform:translateY(-4px);border-color:#8bc7aa}
+.specialties svg{fill:#e3f6ff;stroke:#008ecb;stroke-width:2.85;width:clamp(50px,4.3vw,72px)}
+.specialties button:nth-child(even) svg{stroke:#008345;fill:#dff8ea}
+.specialties .accent{stroke:#008b47}
+.specialties button:nth-child(even) .accent{stroke:#098cbd}
+.specialties button span{min-height:2.5em;text-wrap:balance;line-height:1.22}
+.areas:before{content:'';position:absolute;left:50%;width:100vw;max-width:100%;top:60%;height:40%;z-index:-1;transform:translateX(-50%)}
+#products{padding-top:clamp(52px,4.9vw,85px)}
+#products h2{font-size:clamp(2.4rem,3vw,3.4rem)}
+#products>p:not(.eyebrow,.note){max-width:76ch;font-size:1.06rem;margin-top:13px}
+#products .catalogTools{margin-top:25px}
+.catalogTools .field,.select select{background:#f8fcfa;border-radius:12px;border-color:#c8dfd5}
+.product svg{stroke:#087e87}
+.product .name{font-size:1.09rem}
+.product .pick{font-weight:700;border-radius:10px}
+.product:hover{background:#f2faf5}
+#faq{align-items:start}
+#faq details:first-of-type{margin-top:0}
+#faq summary{padding-block:19px}
+#faq a,.request a{color:var(--green);text-decoration:underline}
+form .consent{display:flex;gap:10px;font-size:.9rem;line-height:1.4;font-weight:400}
+.consent input{width:18px;height:18px;flex-shrink:0;margin:1px 0 0;accent-color:var(--green)}
+form p.note{margin-top:13px;line-height:1.4}
+form input,form textarea{padding:9px;line-height:1.4}
+button:disabled{opacity:.62;cursor:wait}
+.ref{display:block;padding:14px 18px;background:#eaf7ff;border-radius:11px;margin-top:20px;letter-spacing:.05em;font-size:1.3rem}
+p.flag{background:#fff6da;padding:12px 16px;border-radius:12px;font-size:1rem}
+.request,.request p{overflow-wrap:anywhere;white-space:pre-line}
+.request small{display:block;margin:12px 0}
+.contact{grid-template-columns:26% 1fr;gap:2%;padding-block:clamp(28px,2.7vw,44px)}
+.contact h2{font-size:clamp(1.75rem,2.3vw,2.35rem);letter-spacing:-.04em}
+#contact .button{color:#005639;background:white;margin-top:17px;min-height:44px;padding:10px 19px;font-size:.97rem}
+.contact address{border:0;padding:0;display:grid;grid-template-columns:46% 54%;align-items:center}
+.contact address>div{padding-inline:clamp(20px,3vw,52px) 12px;border-left:1px solid #ffffff38}
+.contact address a{margin:0;min-height:41px;gap:11px;letter-spacing:-.01em;width:fit-content;font-size:clamp(1rem,1.23vw,1.18rem)}
+.contact address svg{width:19px;height:19px}
+.contact .office{line-height:1.45}
+.contact .office p{font-size:1rem;margin-top:5px;max-width:41ch;text-wrap:pretty}
+.contact .office .map{font-size:.95rem;min-height:32px;margin-top:3px;gap:8px}
+@media(max-width:1000px){
+ .contact{grid-template-columns:100%;gap:18px}
+ .contactHead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+ #contact .button{margin:0}
+ .contact .channels{padding-left:0;border:none}
+ .contact address{grid-template-columns:48% 52%}
+}
+@media(max-width:690px){
+ .contact{padding-block:23px;gap:12px}
+ .contact h2{font-size:1.5rem}
+ #contact .button{font-size:.9rem;padding:10px 14px}
+ .contact address{grid-template-columns:100%;gap:9px}
+ .contact address>div{padding:0;border:none}
+ .contact address a{min-height:42px}
+ .contact address .office{border-top:1px solid #ffffff38;padding-top:14px}
+ .contact .office p{max-width:100%;margin-top:3px}
+ .contact .office .map{min-height:40px;margin:0}
+}
+@media(max-width:360px){.contact h2{font-size:1.32rem}#contact .button{padding:9px 11px;font-size:.875rem}}
+#contact .button:hover{background:#e0f7ea}
+@media (max-width:1160px){nav{gap:1.55vw;font-size:.935rem}.wrap{width:92%}.specialties button{font-size:.88rem}.hero .button{font-size:.97rem}.hero{background-size:108% 100%}}
+@media(max-width:1000px){
+ :root{--head:72px}
+ .hero{background-size:116% 100%}
+ .stage{min-height:480px;padding:50px 0 115px}
+ h1{font-size:6.5vw}
+ .intro{max-width:48vw}
+ .hero .button{padding:11px 17px;min-height:47px}
+ .specialties button,.specialties button:nth-child(even){min-height:125px}
+}
+@media(max-width:760px){
+ :root{--head:67px}
+ .wrap{width:90%}.top{width:93%}.brand img{width:clamp(106px,31vw,135px)}
+ .hero{background-size:100% auto;background-position:center bottom;background-color:#f1fbf6;overflow:hidden}
+ .hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,transparent 28vw,#f1fbf6 40vw),linear-gradient(90deg,#d7f5ee99,transparent 40%,#e8fff050)}
+ .stage{display:flex;padding:40px 0 36vw;min-height:0;align-items:center}
+ #message .eyebrow{font-size:.73rem;letter-spacing:.1em;gap:8px}
+ #message .eyebrow:before,#message .eyebrow:after{width:15px}
+ h1{font-size:clamp(2.9rem,12.25vw,4.35rem);margin:16px 0 21px}
+ .intro{max-width:min(90vw,450px);font-size:1rem;line-height:1.46}
+ .hero .actions{margin-top:21px;gap:9px}
+ .hero .button{padding:11px 16px;font-size:.9rem;min-height:45px}
+ .specialties{margin-top:-5vw;gap:10px}
+ .specialties button,.specialties button:nth-child(even){border-radius:15px;min-height:112px;padding:12px 3px 9px;gap:4px}
+ .specialties button:last-child{min-height:66px;gap:12px}
+ .specialties svg{width:42px}
+ .specialties button span{font-size:.875rem}
+ #products{padding-top:45px}
+ #faq{gap:15px}
+ #faq h2 br{display:none}
+ #faq h2 br:after{content:' '}
+ .tools .button{padding:9px 12px}
+}
+@media(max-width:410px){
+ .hero .button{padding:11px 12px;font-size:.86rem}
+ .specialties button,.specialties button:nth-child(even){flex-basis:calc(50% - 6px);min-height:98px;gap:7px;padding:12px 4px}
+ .specialties button:last-child{flex-basis:100%}
+ .specialties button span{min-height:1.25em}
+}
+@media(max-width:350px){#message .eyebrow{letter-spacing:.05em}.hero .button{padding-inline:9px;font-size:.81rem}}
+
+/* Logo accents and relaxed interaction states */
+header{background:#fffffffa;box-shadow:0 2px 17px #163d310a}
+nav a:after{border-radius:3px;background:var(--brand)}
+#message .eyebrow:before,#message .eyebrow:after{height:2px;width:22px}
+.eyebrow:before{background:var(--sun);height:2px}
+h1 em{position:relative}
+h1 em:after{content:"";position:absolute;right:4%;bottom:-.09em;width:43%;height:.13em;border-top:.055em solid var(--sun);border-radius:50%;transform:rotate(-3deg)}
+.button.secondary:hover{background:#ebfaf1;border-color:var(--green);color:#00592f}
+.specialties .fill{fill:#76dfae}
+.specialties button:nth-child(even) .accent{stroke:#008bc5}
+.specialties .area1 .fill{fill:#ffbe6d}
+.specialties .area4 .accent{stroke:#ee861d}
+.specialties button:hover,.specialties button:nth-child(even):hover{background:#f9fffa}
+.pale{background:linear-gradient(115deg,#eefaf2,#f4fbfc)}
+.product .pick{border-color:#aad7bf;border-radius:24px}
+.product .pick[aria-pressed=true],.product .pick:hover{background:var(--green);color:white}
+.product .name svg{background:#eaf8f4;border-radius:11px;padding:6px;width:42px;height:42px}
+.field:focus-within,select:focus-visible,form :is(input,textarea):focus-visible{border-color:#2c9b6d;box-shadow:0 0 0 3px #0085441f}
+#contact{background:linear-gradient(118deg,#10453d,#075635)}
+#contact svg,#contact .map{color:#a5f0cf}
+#contact p{color:#e0f3eb}
+footer{background:#0a342d;color:#d6ece3}
+#help{background:linear-gradient(145deg,#03985a,#00733a);box-shadow:0 6px 22px #006a4130;border:2px solid #ffffffd9}
+.guideTop{background:linear-gradient(110deg,#0b503f,#00753b)}
+#guideBody a{background:#00753b}
+#guideBody a:hover{background:#005e33}
+.ref{background:#e6f8ee}
+@media(max-width:760px){
+ .hero:after{background:linear-gradient(0deg,#ecfff444,transparent 38%)}
+ #message .eyebrow:before,#message .eyebrow:after{width:14px}
+ .product .name svg{width:34px;height:34px}
+}
+@media(prefers-reduced-motion:no-preference){
+ :is(a,button,summary,.field,select){transition:background-color .28s ease,color .25s ease,border-color .28s ease,transform .32s ease,box-shadow .32s ease}
+ .specialties button{animation:appear .5s ease-out backwards}
+ .specialties button:nth-child(even){animation-delay:75ms}
+ .portrait{transition:box-shadow .4s ease}
+ .portrait:hover{box-shadow:0 12px 38px #155e411a}
+ details[open]>p{animation:appear .24s ease-out}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

@@ -1,0 +1,14 @@
+dist/
+.env*
+*.sqlite*
+node_modules/
+
+.openai/
+.wrangler/
+.dev.vars*
+
+dist-cloudflare/
+
+wrangler.local.toml
+
+wrangler.toml

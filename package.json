@@ -1,0 +1,1 @@
+{"name":"amaze-enquiries","private":true,"type":"module","scripts":{"build":"node build.mjs","dev":"node dev.mjs","test":"node --test server/test.mjs","build:cloudflare":"node build-cloudflare.mjs"}}

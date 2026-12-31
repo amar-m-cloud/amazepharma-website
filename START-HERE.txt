@@ -1,0 +1,42 @@
+AMAZE PHARMACEUTICALS LIMITED
+Website source | Version 6 | 31 December 2026
+Source revision 27da98bb3dafd0e7327a452a03ba77591413b1d0
+
+Run a local preview
+1. Extract the entire ZIP and open the Amaze-Pharmaceuticals folder in VS Code.
+2. Use Node.js 24. Open a terminal in the folder containing package.json.
+3. Run npm run dev
+4. Visit http://localhost:4173/ in a browser.
+5. Visit http://localhost:4173/#inbox to see local demo submissions.
+6. Press Ctrl+C to stop. Restart after changes to rebuild the preview.
+
+No package installation is required. The preview binds to all interfaces,
+uses a simulated owner and stores sample data in memory. Run it on a trusted
+development machine with sample data only. Stopping it clears local records.
+Do not use dev.mjs as a production server.
+
+Edit the site
+- web/index.html contains the page, navigation, contact information and form.
+- web/portfolio.js contains 43 catalogue entries in seven groups.
+- web/amaze.css and web/style.css define the layout and theme.
+- web/assets contains the logo, artwork, product photos and fonts.
+- web/app.js and web/inbox.js control the interactive parts.
+- server/api.mjs stores enquiries and handles optional notifications.
+- drizzle/0000_enquiries.sql defines the database schema.
+
+Build and test
+Run npm run build followed by npm test. The build creates dist/server/index.js.
+Local tests use temporary data and simulated notifications.
+
+Production
+The included .openai/hosting.json identifies the existing private Site.
+Keep this hidden folder when copying the project. A new independent deployment
+needs its own project configuration, D1 database and trusted authentication
+layer. The production Worker expects the host to supply verified user identity
+headers. Never trust user-supplied identity headers on a different host.
+Set INBOX_OWNER_EMAIL in the secure runtime settings for the authorised owner.
+See README.md for optional email and WhatsApp configuration.
+
+The ZIP contains the committed source plus this guide. It excludes production
+enquiries, secrets, build outputs and Git history. No notification credentials
+are activated by extracting or running this copy.
