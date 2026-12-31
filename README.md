@@ -21,3 +21,5 @@ Configure through the private deployment environment and redeploy. Never add cre
 - https://business.whatsapp.com/products/platform-pricing
 - https://business.whatsapp.com/policy
 - https://www.postman.com/meta/whatsapp-business-platform/request/o65u5m5/send-message-template-text
+
+Cloudflare Pages build: npm run build:cloudflare
